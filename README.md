@@ -73,7 +73,7 @@ An automated email processing system that extracts data from email attachments (
 
 ### LLM Setup (Optional)
 
-1. Get a free Google Gemini API key from [Google AI Studio](https://makersuite.google.com/app/apikey)
+1. Get a free Google Gemini API key from [Google's API Studio](https://makersuite.google.com/app/apikey)
 2. Add the API key in `config.py` or through Settings UI
 3. Set `USE_LLM = True` to enable LLM validation
 

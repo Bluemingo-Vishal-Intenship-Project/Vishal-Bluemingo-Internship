@@ -62,7 +62,7 @@ try:
     print("\nYour LLM integration is ready to use!")
     print("\nNext steps:")
     print("1. Set environment variables:")
-    print('   $env:GEMINI_API_KEY="AIzaSyD3vwgCs469-RAeJaJwzN4JwlI7GPBGPWs"')
+    print('   $env:GEMINI_API_KEY="your-api-key-here"')
     print('   $env:USE_LLM="true"')
     print("2. Run: python desktop_app.py")
     

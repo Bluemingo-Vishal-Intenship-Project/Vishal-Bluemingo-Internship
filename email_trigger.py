@@ -115,13 +115,13 @@ try:
     import config
     import importlib
     # Initial load
-    EMAIL_ID = getattr(config, "EMAIL_ID", "demovishal07@gmail.com")
-    APP_PASSWORD = getattr(config, "APP_PASSWORD", "crwwdjrzbzgujlce")
+    EMAIL_ID = getattr(config, "EMAIL_ID", "")
+    APP_PASSWORD = getattr(config, "APP_PASSWORD", "")
     EMAIL_SUBJECT_FILTER = getattr(config, "EMAIL_SUBJECT_FILTER", "")
 except ImportError:
-    # Fallback to hardcoded values if config doesn't exist
-    EMAIL_ID = "demovishal07@gmail.com"
-    APP_PASSWORD = "crwwdjrzbzgujlce"
+    # Fallback to empty values if config doesn't exist - user must configure
+    EMAIL_ID = ""
+    APP_PASSWORD = ""
     EMAIL_SUBJECT_FILTER = ""
     config = None
     importlib = None
@@ -133,8 +133,8 @@ def _load_email_config():
         if config and importlib:
             # Reload config to get latest values
             importlib.reload(config)
-            EMAIL_ID = getattr(config, "EMAIL_ID", "demovishal07@gmail.com")
-            APP_PASSWORD = getattr(config, "APP_PASSWORD", "crwwdjrzbzgujlce")
+            EMAIL_ID = getattr(config, "EMAIL_ID", "")
+            APP_PASSWORD = getattr(config, "APP_PASSWORD", "")
             EMAIL_SUBJECT_FILTER = getattr(config, "EMAIL_SUBJECT_FILTER", "")
     except (ImportError, AttributeError):
         # Keep current values if reload fails

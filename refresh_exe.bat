@@ -27,3 +27,4 @@ if exist dist\desktop_app.exe (
 
 pause
 
+
