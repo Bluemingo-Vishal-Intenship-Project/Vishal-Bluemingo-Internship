@@ -15,10 +15,27 @@ An automated email processing system that extracts data from email attachments (
 
 ### Prerequisites
 
-- Python 3.11 or higher
 - Windows 10/11 (64-bit)
+- OR Python 3.11+ (if running from source)
 
-### Setup
+### Option 1: Run Executable (Easiest - No Python Required!)
+
+1. **Download the repository**
+   - Clone or download ZIP from GitHub
+   - Extract the files
+
+2. **Run the executable**
+   - Navigate to `dist` folder
+   - Double-click `desktop_app.exe`
+   - **That's it!** No Python installation needed!
+
+3. **Configure (first time)**
+   - Click "⚙ Settings" in the app
+   - Add your email credentials
+   - Add API key (optional)
+   - Configure file paths (optional)
+
+### Option 2: Run from Source (For Developers)
 
 1. **Clone the repository**
    ```bash
