@@ -4,12 +4,12 @@ An automated email processing system that extracts data from email attachments (
 
 ## Features
 
-- 📧 **Automatic Email Monitoring**: Checks for new emails with attachments
-- 📄 **Multi-Format Support**: Processes PDF, DOCX, and Excel files
-- 🤖 **LLM Validation**: Optional Google Gemini integration for data validation
-- 📊 **Excel Consolidation**: Automatically appends extracted data to master file
-- 🖥️ **Desktop GUI**: User-friendly interface for monitoring and control
-- ⚙️ **Configurable Settings**: Easy configuration through settings window
+-  **Automatic Email Monitoring**: Checks for new emails with attachments
+-  **Multi-Format Support**: Processes PDF, DOCX, and Excel files
+-  **LLM Validation**: Optional Google Gemini integration for data validation
+-  **Excel Consolidation**: Automatically appends extracted data to master file
+-  **Desktop GUI**: User-friendly interface for monitoring and control
+-  **Configurable Settings**: Easy configuration through settings window
 
 ## Installation
 
